@@ -33,22 +33,31 @@ adb -s $serial shell am start -n dev.tvdashboard.app/.DashboardActivity
 
 ### TV setup
 
-1. **Usage access (required):** On first launch, choose **Open usage access**, enable **SwictrU**, then press **Back**. If the list is empty, open another app and return to SwictrU.
-2. **Display over other apps (optional):** Go to **Settings > Apps > Special app access > Display over other apps** and enable **SwictrU**. If long-press OK is not mapped, you can also hold **OK** on a tile to open this setting while overlay mode is off. Without this permission, launch SwictrU as a regular app.
-3. **Now-playing artwork (optional):** Press **Down** on a tile, choose **Notification access** and enable **SwictrU**. Return to the player and reopen the strip. If the TV does not offer this permission, the switcher still works.
+| Permission | Status | What it enables | How to turn it on |
+| --- | --- | --- | --- |
+| **Usage access** | **Required** | Recent apps and Quick Swap | On first launch, choose **Open usage access**, enable **SwictrU** and press **Back**. |
+| **Display over other apps** | Optional | The strip over the current app | In **Special app access**, choose **Display over other apps** and enable **SwictrU**. |
+| **Notification access** | Optional | The **Playing** badge and cover art | Press **D-pad Down** on a tile, choose **Notification access** and enable **SwictrU**. |
 
-To revoke a permission, return to its entry under **Settings > Apps > Special app access** and turn off **SwictrU**.
+Change or revoke access under **Settings > Apps > Special app access**. If the list is empty, open another app and return to SwictrU. If long-press OK isn't mapped, holding **OK** on a tile opens overlay settings when overlay access is off.
 
-Android requires broad notification access for SwictrU to discover media sessions. SwictrU disables all notification categories on devices that support filtering. While the strip is visible, it checks playback status and uses only artwork embedded in the session or readable thumbnails from the player itself. It does not follow web or file URLs. Players that do not report active playback keep their normal tiles.
+Android requires notification access to discover media sessions. SwictrU doesn't read notification text. It uses only artwork supplied by the player, not screenshots or live video. [See how SwictrU handles your data](../../README.md#permissions-and-privacy).
 
 ## Features
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="media/recent-apps.png">
+    <img src="media/recent-apps.gif" alt="SwictrU moves the white focus ring between recent apps as you browse left and right" width="920">
+  </picture>
+</p>
+
 | Feature | How to use it |
 | --- | --- |
-| [Recent apps](../../README.md#recent-apps) | Browse with **Left / Right** and press **OK** to open an app. Press **Back** to close the strip or let it fade after 10 seconds. |
-| [Quick Swap](../../README.md#quick-swap) | Open SwictrU over an app and press **OK** to return to the previous app. |
-| [App settings](../../README.md#app-settings) | Highlight an app and press **D-pad Up** to open Android's **App info**. |
-| [Live Play](../../README.md#live-play) | Use the [direct overlay](#direct-overlay) while watching. Press **D-pad Down** to set up the **Playing** badge and artwork. |
+| [Recent apps](../../README.md#recent-apps) | Browse with **Left / Right**. Press **OK** to open or **Back** to dismiss. |
+| [Quick Swap](../../README.md#quick-swap) | Press **OK** to return to your previous app. |
+| [App settings](../../README.md#app-settings) | **D-pad Up** opens **App info**. |
+| [Live Play](../../README.md#live-play) | **D-pad Down** sets up cover art and the **Playing** badge. |
 
 See the full [remote controls](../../README.md#remote-controls).
 
