@@ -16,9 +16,9 @@ The app you just left should be the easiest one to get back to. After Google [re
 
 ## Installing SwictrU
 
-SwictrU works alongside your launcher on Android TV and Google TV devices running Android 10 or later, including Google TV Streamer. Your app history stays on your TV.
+SwictrU works alongside your launcher on Android TV and Google TV, including Google TV Streamer. Your app history stays on your TV.
 
-1. **[Download SwictrU v1.7 (APK)](https://github.com/code-cntrl/SwictrU-Releases/releases/download/v1.7/SwictrU-v1.7.apk)**. The installer is `SwictrU-v1.7.apk`, not GitHub's ZIP or tar archive.
+1. **[Get the latest SwictrU release](https://github.com/code-cntrl/SwictrU-Releases/releases/latest)**. Under **Assets**, download the `.apk` file, not the ZIP or tar archive.
 2. **Install it on your TV.** Transfer the APK to your TV and open it with a file manager, or [install with ADB](android/switchru/README.md#install-with-adb). Then open **SwictrU**.
 3. **Enable Usage access.** Choose **Open usage access**, turn on **SwictrU** and press **Back**. If the strip is empty, open another app and return to SwictrU.
 4. **Add a shortcut (optional).** [Map a long press of OK or use the star button](#set-up-a-remote-shortcut) to open SwictrU without going through Home.
@@ -40,7 +40,7 @@ With [long-press OK mapped](#set-up-a-remote-shortcut), **hold** <kbd>OK</kbd> t
 <details>
 <summary>Which apps appear, and which one gets highlighted?</summary>
 
-The strip shows usage history, not running processes. SwictrU prefers the TV version of each app and includes sideloaded apps with a regular launcher entry. Home, Settings, SwictrU and apps Android marks as stopped are excluded. Reopening a stopped app makes it eligible again. Android and the app decide whether to resume or restart.
+The strip shows usage history, not running processes. SwictrU prefers TV launcher entries and includes sideloaded apps with a regular launcher entry. Home, Settings, SwictrU and apps Android marks as stopped are excluded. Reopening a stopped app makes it eligible again. Android and the app decide whether to resume or restart.
 
 The order stays newest first. If the first tile is the current app, Quick Swap highlights the next one. From Home, with only one tile, or when the current app is unknown, it highlights the first tile. Reopening the visible strip keeps your selection.
 

@@ -11,17 +11,17 @@ SwictrU is a recent-app switcher for Android TV and Google TV.
 
 ## Install the release
 
-The app requires an Android TV device with Leanback support and Android 10 (API 29) or later. It targets Android 14 (API 34).
+You'll need an Android TV or Google TV device with Leanback support.
 
-[Download the signed SwictrU v1.7 APK](https://github.com/code-cntrl/SwictrU-Releases/releases/download/v1.7/SwictrU-v1.7.apk). Transfer it to the TV and open it with a file manager, or install it from a computer using ADB.
+Open the [latest SwictrU release](https://github.com/code-cntrl/SwictrU-Releases/releases/latest) and download the `.apk` file under **Assets**. Transfer it to the TV and open it with a file manager, or install it from a computer using ADB.
 
 ### Install with ADB
 
-Install Android SDK Platform Tools and put `platform-tools` on your `PATH`. Connect and authorize the TV for ADB. Open PowerShell in the download directory, run `adb devices` and replace `SERIAL` with the TV's identifier:
+Install Android SDK Platform Tools and put `platform-tools` on your `PATH`. Connect and authorize the TV for ADB. Open PowerShell in the download directory, run `adb devices` and replace `SERIAL` with the TV's identifier and `FILE.apk` with the downloaded filename:
 
 ```powershell
 $serial = 'SERIAL'
-adb -s $serial install -r .\SwictrU-v1.7.apk
+adb -s $serial install -r ".\FILE.apk"
 adb -s $serial shell am start -n dev.tvdashboard.app/.DashboardActivity
 ```
 
@@ -35,7 +35,7 @@ adb -s $serial shell am start -n dev.tvdashboard.app/.DashboardActivity
 
 To revoke a permission, return to its entry under **Settings > Apps > Special app access** and turn off **SwictrU**.
 
-Android requires broad notification access for SwictrU to discover media sessions. SwictrU disables all notification categories in its listener on Android 14. While the strip is visible, it checks playback status and uses only artwork embedded in the session or readable thumbnails from the player itself. It does not follow web or file URLs. Players that do not report active playback keep their normal tiles.
+Android requires broad notification access for SwictrU to discover media sessions. SwictrU disables all notification categories on devices that support filtering. While the strip is visible, it checks playback status and uses only artwork embedded in the session or readable thumbnails from the player itself. It does not follow web or file URLs. Players that do not report active playback keep their normal tiles.
 
 ## Features
 
