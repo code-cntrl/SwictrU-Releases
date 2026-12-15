@@ -18,10 +18,14 @@
 
 SwictrU works alongside your launcher on Android TV and Google TV, including Google TV Streamer. Your app history stays on your TV.
 
-1. **[Download SwictrU.apk](https://github.com/code-cntrl/SwictrU-Releases/releases/latest/download/SwictrU.apk)**. This link goes straight to the latest signed installer. No GitHub account needed.
-2. **Install it on your TV.** Transfer the APK to your TV and open it with a file manager, or [install with ADB](android/switchru/README.md#install-with-adb). Then open **SwictrU**.
-3. **Enable Usage access.** Choose **Open usage access**, turn on **SwictrU** and press **Back**. If the strip is empty, open another app and return to SwictrU.
-4. **Add a shortcut (optional).** [Map a long press of OK or use the star button](#set-up-a-remote-shortcut) to open SwictrU without going through Home.
+**On your TV:** Open [Downloader by AFTVnews](https://www.aftvnews.com/downloader/), enter **1111756** in the URL field, then choose **Go** and **Install**.
+
+**From a phone or computer:** [Download SwictrU.apk](https://github.com/code-cntrl/SwictrU-Releases/releases/latest/download/SwictrU.apk). Transfer it to the TV and open it with a file manager, or [install with ADB](android/switchru/README.md#install-with-adb).
+
+Both options get the latest signed APK without a GitHub account.
+
+1. **Enable Usage access.** Open SwictrU, choose **Open usage access**, turn on **SwictrU** and press **Back**. If the strip is empty, open another app and return to SwictrU.
+2. **Add a shortcut (optional).** [Map a long press of OK or use the star button](#set-up-a-remote-shortcut) to open SwictrU without going through Home.
 
 ## Features
 

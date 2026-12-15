@@ -17,7 +17,7 @@ You'll need an Android TV or Google TV device with Leanback support.
 
 ### Install with Downloader
 
-Open [Downloader by AFTVnews](https://www.aftvnews.com/downloader/) on your TV. Paste the [direct APK link](https://github.com/code-cntrl/SwictrU-Releases/releases/latest/download/SwictrU.apk) into the URL field, choose **Go**, then select **Install**.
+Open [Downloader by AFTVnews](https://www.aftvnews.com/downloader/) on your TV, enter **1111756** in the URL field, choose **Go**, then select **Install**. The [code](https://aftv.news/1111756+) points to the latest signed APK, so you can use it again for updates.
 
 ### Install with ADB
 
