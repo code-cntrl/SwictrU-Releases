@@ -12,6 +12,8 @@
   <a href="#installing-swictru">Install</a> &middot; <a href="#features">Features</a> &middot; <a href="#set-up-a-remote-shortcut">Remote shortcuts</a>
 </p>
 
+The app you just left should be the easiest one to get back to. After Google [removed Android TV's original Recent Apps switcher](https://android.googlesource.com/platform/frameworks/base/+/0e88d32b96526adc241ce7a0970e8177b4254810), we built SwictrU to do **one thing beautifully: switch apps without a trip through Home.** Press your remote shortcut and a slim row of tiles appears at the bottom of the picture. Your previous app is already framed in white. Tap **OK** and you're back.
+
 ## Installing SwictrU
 
 SwictrU works alongside your launcher on Android TV and Google TV devices running Android 10 or later, including Google TV Streamer. Your app history stays on your TV.
