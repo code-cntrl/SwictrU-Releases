@@ -14,6 +14,13 @@
 
 **Switch seamlessly to any of your recent apps, not just the last one.** After Google [removed Android TV's original Recent Apps switcher](https://android.googlesource.com/platform/frameworks/base/+/0e88d32b96526adc241ce7a0970e8177b4254810), we built SwictrU to do that one thing beautifully. With the overlay enabled, your remote shortcut brings up a slim row of tiles right over the app you're using, leaving the rest of the picture clear. Tap **OK** to jump back, or browse **Left** and **Right** to pick another app. No detour through Home.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="android/switchru/media/recent-apps.png">
+    <img src="android/switchru/media/recent-apps.gif" alt="SwictrU moves the white focus ring between recent apps as you browse left and right" width="920">
+  </picture>
+</p>
+
 ## Installing SwictrU
 
 SwictrU works alongside your launcher on Android TV and Google TV, including Google TV Streamer. Your app history stays on your TV.
@@ -30,13 +37,6 @@ Both options get the latest signed APK without a GitHub account.
 ## Features
 
 ### Recent apps
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="android/switchru/media/recent-apps.png">
-    <img src="android/switchru/media/recent-apps.gif" alt="SwictrU moves the white focus ring between recent apps as you browse left and right" width="920">
-  </picture>
-</p>
 
 Browse up to **12 apps** from the past week, including sideloaded apps. The strip fades after **10 seconds** of inactivity.
 

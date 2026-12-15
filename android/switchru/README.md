@@ -9,6 +9,13 @@
 
 SwictrU is a recent-app switcher for Android TV and Google TV.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="media/recent-apps.png">
+    <img src="media/recent-apps.gif" alt="SwictrU moves the white focus ring between recent apps as you browse left and right" width="920">
+  </picture>
+</p>
+
 ## Install the release
 
 You'll need an Android TV or Google TV device with Leanback support.
@@ -44,13 +51,6 @@ Change or revoke access under **Settings > Apps > Special app access**. If the l
 Android requires notification access to discover media sessions. SwictrU doesn't read notification text. It uses only artwork supplied by the player, not screenshots or live video. [See how SwictrU handles your data](../../README.md#permissions-and-privacy).
 
 ## Features
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="media/recent-apps.png">
-    <img src="media/recent-apps.gif" alt="SwictrU moves the white focus ring between recent apps as you browse left and right" width="920">
-  </picture>
-</p>
 
 | Feature | How to use it |
 | --- | --- |
