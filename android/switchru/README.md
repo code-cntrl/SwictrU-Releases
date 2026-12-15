@@ -52,12 +52,12 @@ Android requires notification access to discover media sessions. SwictrU doesn't
 
 ## Features
 
-| Feature | How to use it |
-| --- | --- |
-| [Recent apps](../../README.md#recent-apps) | Browse with **Left / Right**. Press **OK** to open or **Back** to dismiss. |
-| [Quick Swap](../../README.md#quick-swap) | Press **OK** to return to your previous app. |
-| [App settings](../../README.md#app-settings) | **D-pad Up** opens **App info**. |
-| [Live Play](../../README.md#live-play) | **D-pad Down** sets up cover art and the **Playing** badge. |
+| Feature | How to use it | Demo |
+| --- | --- | :---: |
+| [Recent apps](../../README.md#recent-apps) | Browse with **Left / Right**. Press **OK** to open or **Back** to dismiss. | <picture><source media="(prefers-reduced-motion: reduce)" srcset="media/recent-apps.png"><img src="media/recent-apps.gif" alt="Browsing recent apps with the D-pad" width="360"></picture> |
+| [Quick Swap](../../README.md#quick-swap) | Press **OK** to return to your previous app. | <picture><source media="(prefers-reduced-motion: reduce)" srcset="media/quick-swap.png"><img src="media/quick-swap.gif" alt="Switching between the gallery and music player" width="360"></picture> |
+| [App settings](../../README.md#app-settings) | **D-pad Up** opens **App info**. | <picture><source media="(prefers-reduced-motion: reduce)" srcset="media/app-info.png"><img src="media/app-info.gif" alt="Opening Android App info for Live TV" width="360"></picture> |
+| [Live Play](../../README.md#live-play) | **D-pad Down** sets up cover art and the **Playing** badge. | <picture><source media="(prefers-reduced-motion: reduce)" srcset="media/live-play.png"><img src="media/live-play.gif" alt="Cover art and the Playing badge change with playback" width="360"></picture> |
 
 See the full [remote controls](../../README.md#remote-controls).
 

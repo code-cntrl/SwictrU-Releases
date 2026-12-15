@@ -40,9 +40,23 @@ Both options get the latest signed APK without a GitHub account.
 
 Browse up to **12 apps** from the past week, including sideloaded apps. The strip fades after **10 seconds** of inactivity.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="android/switchru/media/recent-apps.png">
+    <img src="android/switchru/media/recent-apps.gif" alt="Browsing recent apps with the D-pad" width="720">
+  </picture>
+</p>
+
 ### Quick Swap
 
 Open SwictrU over an app and tap **OK** to switch to the previous one. Repeat to switch back.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="android/switchru/media/quick-swap.png">
+    <img src="android/switchru/media/quick-swap.gif" alt="Quick Swap switches from the photo gallery to the music player and back" width="720">
+  </picture>
+</p>
 
 <details>
 <summary>How SwictrU picks and highlights apps</summary>
@@ -57,9 +71,23 @@ Apps stay in newest-first order. If the first tile is the current app and there'
 
 Press **D-pad Up** for Android's **App info**. Choose **Force stop** there and confirm if available.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="android/switchru/media/app-info.png">
+    <img src="android/switchru/media/app-info.gif" alt="Pressing Up on the Live TV tile opens its Android App info panel" width="720">
+  </picture>
+</p>
+
 ### Live Play
 
 Press **D-pad Down** to enable cover art and the **Playing** badge. A [direct overlay shortcut](android/switchru/README.md#direct-overlay) helps keep video playing while you browse, though some players may pause.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="android/switchru/media/live-play.png">
+    <img src="android/switchru/media/live-play.gif" alt="The music tile updates its cover art as tracks change and hides the Playing badge when paused" width="720">
+  </picture>
+</p>
 
 ## Set up a remote shortcut
 
