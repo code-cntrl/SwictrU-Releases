@@ -12,13 +12,13 @@
   <a href="#installing-swictru">Install</a> &middot; <a href="#features">Features</a> &middot; <a href="#set-up-a-remote-shortcut">Remote shortcuts</a>
 </p>
 
-The app you just left should be the easiest one to get back to. After Google [removed Android TV's original Recent Apps switcher](https://android.googlesource.com/platform/frameworks/base/+/0e88d32b96526adc241ce7a0970e8177b4254810), we built SwictrU to do **one thing beautifully: switch apps without a trip through Home.** Press your remote shortcut and a slim row of tiles appears at the bottom of the picture. Your previous app is already framed in white. Tap **OK** and you're back.
+**Switch seamlessly to any of your recent apps, not just the last one.** After Google [removed Android TV's original Recent Apps switcher](https://android.googlesource.com/platform/frameworks/base/+/0e88d32b96526adc241ce7a0970e8177b4254810), we built SwictrU to do that one thing beautifully. With the overlay enabled, your remote shortcut brings up a slim row of tiles right over the app you're using, leaving the rest of the picture clear. Tap **OK** to jump back, or browse **Left** and **Right** to pick another app. No detour through Home.
 
 ## Installing SwictrU
 
 SwictrU works alongside your launcher on Android TV and Google TV, including Google TV Streamer. Your app history stays on your TV.
 
-1. **[Get the latest SwictrU release](https://github.com/code-cntrl/SwictrU-Releases/releases/latest)**. Under **Assets**, download the `.apk` file, not the ZIP or tar archive.
+1. **[Download SwictrU.apk](https://github.com/code-cntrl/SwictrU-Releases/releases/latest/download/SwictrU.apk)**. This link goes straight to the latest signed installer. No GitHub account needed.
 2. **Install it on your TV.** Transfer the APK to your TV and open it with a file manager, or [install with ADB](android/switchru/README.md#install-with-adb). Then open **SwictrU**.
 3. **Enable Usage access.** Choose **Open usage access**, turn on **SwictrU** and press **Back**. If the strip is empty, open another app and return to SwictrU.
 4. **Add a shortcut (optional).** [Map a long press of OK or use the star button](#set-up-a-remote-shortcut) to open SwictrU without going through Home.

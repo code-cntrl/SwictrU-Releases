@@ -13,15 +13,19 @@ SwictrU is a recent-app switcher for Android TV and Google TV.
 
 You'll need an Android TV or Google TV device with Leanback support.
 
-Open the [latest SwictrU release](https://github.com/code-cntrl/SwictrU-Releases/releases/latest) and download the `.apk` file under **Assets**. Transfer it to the TV and open it with a file manager, or install it from a computer using ADB.
+[Download the latest signed SwictrU.apk](https://github.com/code-cntrl/SwictrU-Releases/releases/latest/download/SwictrU.apk). Transfer it to the TV and open it with a file manager, or install it from a computer using ADB.
+
+### Install with Downloader
+
+Open [Downloader by AFTVnews](https://www.aftvnews.com/downloader/) on your TV. Paste the [direct APK link](https://github.com/code-cntrl/SwictrU-Releases/releases/latest/download/SwictrU.apk) into the URL field, choose **Go**, then select **Install**.
 
 ### Install with ADB
 
-Install Android SDK Platform Tools and put `platform-tools` on your `PATH`. Connect and authorize the TV for ADB. Open PowerShell in the download directory, run `adb devices` and replace `SERIAL` with the TV's identifier and `FILE.apk` with the downloaded filename:
+Install Android SDK Platform Tools and put `platform-tools` on your `PATH`. Connect and authorize the TV for ADB. Open PowerShell in the download directory, run `adb devices` and replace `SERIAL` with the TV's identifier:
 
 ```powershell
 $serial = 'SERIAL'
-adb -s $serial install -r ".\FILE.apk"
+adb -s $serial install -r .\SwictrU.apk
 adb -s $serial shell am start -n dev.tvdashboard.app/.DashboardActivity
 ```
 
